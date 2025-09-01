@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>CRUD - Create Read Update Delete</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 id="login"></h1>
+        <h1>Cadastro de Usuário</h1>
+        <form id="formUsuario">
+            <input id="usuarioId">
+            <input type="text" id="nome" placeholder="Nome" required>
+            <input type="email" id="email" placeholder="Email" required>
+            <input type="number" id="idade" placeholder="Idade" required>    
+            <input type="password" id="digite a senha" placeholder="digite a senha" required>    
+            <input type="password" id="validar a senha"placeholder="repita a senha" required> 
+            <button onclick="showpassword()">Ver Senha</button>
+            <button onclick="clearForm()">Limpar Formulário</button>
+            <button onclick="login()">Login</button>
+           
+            <h2>Endereço</h2>
+                CEP:<input id="cep" onblur="pesquisacep(this.value)" placeholder="CEP" required>
+                RUA:<input type="text" id="bairro">
+                CIDADE:<input type="text" id="cidade">
+                UF:<input type="text" id="uf">
+                IBGE:<input type="text" id="ibge">
+                    IBGE
+                 <button onclick ="salvar()">salvar</button>
+
+        </form>
+        <h2>Usuários</h2>
+        <ul id="listaUsuarios"></ul>
+    </div>
+    <script src="script.js"></script>
+    <script src="js/apiviacep,js"></script>
+</body>
+</html>
